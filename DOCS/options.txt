@@ -1,0 +1,136 @@
+M&FOS — EDITIONS & OPTIONS
+==========================
+
+M&FOS is designed to adapt to different devices and use cases.
+
+The system offers five editions, sharing the same core while providing different configurations and purposes.
+
+--------------------------------------------------
+1. LITE
+--------------------------------------------------
+
+Purpose:
+Minimal and lightweight system.
+
+Description:
+Includes the basic M&FOS system without preinstalled applications.
+
+Designed for:
+- Users who want a minimal system.
+- Custom configurations.
+- Low resource usage.
+- Users who prefer installing only what they need.
+
+--------------------------------------------------
+2. SERVER
+--------------------------------------------------
+
+Purpose:
+Server-oriented edition.
+
+Description:
+Designed for managing and operating an HTTP server.
+
+Designed for:
+- HTTP server management.
+- Network utilities.
+- Server-oriented applications.
+
+--------------------------------------------------
+3. SCHOOL
+--------------------------------------------------
+
+Purpose:
+Educational edition.
+
+Description:
+Designed for educational environments, featuring administrator-oriented management and school-related functionality.
+
+Designed for:
+- Educational projects.
+- Classroom environments.
+- Managed devices.
+
+--------------------------------------------------
+4. PHONE
+--------------------------------------------------
+
+Purpose:
+Vertical device experience.
+
+Description:
+Designed for portrait-oriented displays, featuring a dedicated interface and applications adapted to vertical layouts.
+
+Designed for:
+- Vertical screens.
+- Phone-like interfaces.
+- Dedicated applications.
+
+--------------------------------------------------
+5. PC
+--------------------------------------------------
+
+Purpose:
+Desktop-oriented experience.
+
+Description:
+Designed to provide an experience similar to a laptop or desktop computer.
+
+Designed for:
+- Desktop-style interfaces.
+- Larger displays.
+- Productivity-oriented use.
+
+--------------------------------------------------
+INTERFACE OPTIONS
+--------------------------------------------------
+
+M&FOS supports different interface configurations.
+
+TERMINAL
+--------
+A minimal text-based interface designed to reduce graphical resource usage.
+
+ICONS
+-----
+A graphical interface featuring icons and visual navigation.
+
+--------------------------------------------------
+APPLICATION MODES
+--------------------------------------------------
+
+SINGLEAPP
+---------
+Applications are displayed and used individually, with an application-focused interface.
+
+MULTIAPP
+--------
+Multiple applications can be displayed within a single page or interface.
+
+--------------------------------------------------
+CONFIGURATION
+--------------------------------------------------
+
+Configuration options may be managed through config.txt.
+
+Available options and compatibility may vary depending on the edition, hardware and software version.
+
+--------------------------------------------------
+EDITION NOTES
+--------------------------------------------------
+
+The five editions share the M&FOS core but may differ in applications, interface, functionality and configuration.
+
+Not every feature or option is necessarily available in every edition.
+
+For installation instructions, consult INSTALLATION.txt.
+
+For the current official release, consult VERSION/CURRENT.txt.
+
+--------------------------------------------------
+
+M&FOS
+Multi-Function Operating System
+
+Copyright © 2026 M&FOS.
+All rights reserved.
