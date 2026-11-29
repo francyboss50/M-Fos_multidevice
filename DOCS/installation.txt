@@ -1,0 +1,87 @@
+M&FOS — INSTALLATION GUIDE
+==========================
+
+1. INTRODUCTION
+---------------
+This document explains how to install M&FOS on compatible hardware.
+
+M&FOS is designed for ESP32-based devices. Installation procedures, requirements and compatibility may vary depending on the device and software version.
+
+Always use the installation files corresponding to your specific device and M&FOS release.
+
+2. REQUIREMENTS
+--------------
+Before installation, make sure you have:
+
+- A compatible ESP32 device.
+- A USB cable capable of data transfer.
+- A computer capable of running the installation tools.
+- The required drivers, if applicable.
+- The official M&FOS installation files.
+- Sufficient available storage on the target device.
+
+3. DOWNLOAD
+----------
+Download the desired version of M&FOS from the official repository.
+
+Make sure you select the correct version and verify that the downloaded files are complete.
+
+Do not mix installation files from different releases.
+
+4. INSTALLATION
+--------------
+Follow the installation instructions provided inside the selected version directory.
+
+If an official installer is available, use it whenever possible.
+
+Before starting installation:
+
+- Disconnect unnecessary peripherals.
+- Ensure the device has sufficient power.
+- Back up any important data stored on the device.
+- Verify that the selected firmware is compatible with your hardware.
+
+5. IMPORTANT WARNINGS
+--------------------
+Installation may overwrite existing firmware, files or data stored on the device.
+
+Some installation procedures may erase the device's flash memory.
+
+Make sure you understand the installation process before proceeding.
+
+The project maintainers are not responsible for data loss, hardware damage or problems caused by incorrect installation, to the extent permitted by applicable law.
+
+6. TROUBLESHOOTING
+------------------
+If installation fails:
+
+- Check the USB cable and connection.
+- Verify that the correct device is selected.
+- Ensure the required drivers are installed.
+- Check that the firmware matches your hardware.
+- Retry using the official installation files.
+- Consult the documentation for your specific release.
+
+If the problem persists, report it through the official M&FOS repository.
+
+7. AFTER INSTALLATION
+--------------------
+After installation, restart the device if required.
+
+Verify that M&FOS starts correctly and that the expected features are available.
+
+For version-specific information, consult the README file inside the corresponding release directory.
+
+8. SUPPORT
+----------
+For issues, bugs or questions, visit the official M&FOS GitHub repository.
+
+Always include your device model, M&FOS version and a description of the problem when requesting support.
+
+--------------------------
+
+M&FOS
+Multi-Function Operating System
+
+Copyright © 2027 M&FOS.
+All rights reserved.
