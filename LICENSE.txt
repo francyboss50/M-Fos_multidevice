@@ -1,0 +1,68 @@
+# M&FOS PROPRIETARY LICENSE
+
+Copyright © 2027 M&FOS. All rights reserved.
+
+## 1. Ownership
+
+M&FOS, including its source code, software, documentation, designs and original assets, is protected by copyright and other applicable intellectual property laws.
+
+All rights remain with the copyright holder unless explicitly granted by this license.
+
+## 2. Permitted Use
+
+Users are permitted to:
+
+- View the source code.
+- Download the repository for personal reference and educational purposes.
+- Study the software and its architecture.
+- Modify copies for private, personal use, provided such modifications are not distributed.
+
+## 3. Restrictions
+
+Without prior written permission from the copyright holder, users may not:
+
+- Redistribute, republish or share the original source code.
+- Distribute modified, adapted or derivative versions of the software.
+- Publish copies or forks containing the protected source code.
+- Sell, sublicense or commercially exploit the software.
+- Claim ownership or authorship of the original project.
+- Remove or alter copyright notices, credits or license information.
+- Use the software or its source code as the basis for unauthorized public distributions.
+
+## 4. Contributions
+
+Submitting contributions, modifications, suggestions or other materials does not grant permission to redistribute M&FOS or create unofficial public versions.
+
+Any contribution intended for inclusion in the official project may be subject to separate terms agreed upon with the copyright holder.
+
+## 5. Third-Party Components
+
+Third-party software, libraries, tools and components included in or used by M&FOS remain subject to their respective licenses.
+
+This license does not override or restrict rights granted by applicable third-party licenses.
+
+## 6. No Warranty
+
+M&FOS is provided "AS IS", without warranties of any kind, express or implied, to the extent permitted by applicable law.
+
+The copyright holder is not responsible for damages arising from the use or inability to use the software, to the extent permitted by applicable law.
+
+## 7. Termination
+
+Permission granted under this license terminates automatically if its terms are violated.
+
+Upon termination, the user must cease any use not otherwise legally authorized.
+
+## 8. Permissions
+
+Requests for redistribution, publication of modified versions, commercial use or other permissions must be submitted to and explicitly approved by the copyright holder.
+
+## 9. Applicable Law
+
+This license is subject to applicable copyright laws and other relevant legislation.
+
+---
+
+**M&FOS — Multi-Function Operating System**
+
+All rights reserved.
