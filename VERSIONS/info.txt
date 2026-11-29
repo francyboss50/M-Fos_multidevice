@@ -1,0 +1,33 @@
+M&FOS — VERSION INFORMATION
+=========================
+
+This directory contains version-related information for M&FOS.
+
+VERSION STRUCTURE
+-----------------
+Each release of M&FOS is stored in its own directory in the main repository.
+
+Examples:
+- V01 = First release
+- V02 = Second release
+- V03 = Third release
+
+Each version directory contains the files, firmware, installation tools and documentation associated with that specific release.
+
+VERSIONING RULES
+----------------
+- Published versions should not be modified unnecessarily.
+- Each new official release should receive a new version directory.
+- Older versions should remain available for reference.
+- Changes, fixes and new features should be documented.
+- Version numbers should follow the project's release order.
+
+PURPOSE
+-------
+This system allows users to identify, download and maintain different versions of M&FOS while keeping releases organized and accessible.
+
+M&FOS
+Multi-Function Operating System
+
+Copyright © 2026 M&FOS.
+All rights reserved.
